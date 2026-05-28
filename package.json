@@ -1,0 +1,28 @@
+{
+  "name": "heroku-ci-mcp",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/QuitCarbon/heroku-ci-mcp.git"
+  },
+  "description": "MCP server exposing Heroku CI test-run results and logs",
+  "type": "module",
+  "bin": {
+    "heroku-ci-mcp": "src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "license": "UNLICENSED",
+  "private": false
+}
